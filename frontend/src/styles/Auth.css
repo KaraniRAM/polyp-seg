@@ -1,0 +1,59 @@
+.auth-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+  display: flex; align-items: center; justify-content: center;
+  padding: 1rem;
+}
+.auth-card {
+  background: #fff; border-radius: 16px;
+  padding: 2.5rem; width: 100%; max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  position: relative;
+}
+.auth-card.wide { max-width: 660px; }
+.auth-header { text-align: center; margin-bottom: 2rem; position: relative; }
+.auth-logo { font-size: 3rem; margin-bottom: 0.5rem; }
+.auth-header h1 { font-size: 1.8rem; color: #1e3a5f; margin: 0; }
+.auth-header p  { color: #64748b; margin-top: 0.25rem; }
+.btn-back {
+  position: absolute; left: 0; top: 0;
+  background: #f1f5f9; border: none; border-radius: 8px;
+  padding: 0.4rem 0.8rem; cursor: pointer;
+  color: #475569; font-size: 0.85rem;
+}
+.btn-back:hover { background: #e2e8f0; }
+.admin-info-box {
+  background: #f0f9ff; border: 1px solid #bae6fd;
+  border-radius: 8px; padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem; color: #0c4a6e; font-size: 0.85rem;
+}
+.form-group { margin-bottom: 1.2rem; }
+.form-group label {
+  display: block; font-weight: 500;
+  color: #374151; margin-bottom: 0.4rem; font-size: 0.9rem;
+}
+.form-group input {
+  width: 100%; padding: 0.7rem 1rem;
+  border: 1.5px solid #e5e7eb; border-radius: 8px;
+  font-size: 0.95rem; box-sizing: border-box; transition: border-color 0.2s;
+}
+.form-group input:focus { outline: none; border-color: #3b82f6; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.btn-primary {
+  width: 100%; padding: 0.85rem;
+  background: #1e3a5f; color: #fff;
+  border: none; border-radius: 8px;
+  font-size: 1rem; font-weight: 600; cursor: pointer;
+  margin-top: 0.5rem; transition: background 0.2s;
+}
+.btn-primary:hover:not(:disabled) { background: #2563eb; }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+.auth-links { text-align: center; margin-top: 1.5rem; color: #64748b; font-size: 0.9rem; }
+.auth-links a { color: #3b82f6; text-decoration: none; font-weight: 500; }
+
+/* Password strength */
+.password-strength { margin-top: 0.5rem; }
+.strength-bar { display: flex; gap: 4px; margin-bottom: 4px; }
+.strength-segment { flex: 1; height: 4px; border-radius: 2px; transition: background 0.3s; }
+.strength-list { list-style: none; padding: 0; margin: 4px 0 0; font-size: 0.78rem; }
+.strength-list li { margin-bottom: 2px; }
